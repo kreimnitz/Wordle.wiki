@@ -15,13 +15,11 @@ soare
           </blockquote>
         </details>
         <details>
-          <summary>00010 appal</summary>
+          <summary>00010 guppy</summary>
           <blockquote>
-            01000 puffy
+            02102 puffy
 <br/>
-            01100 puppy
-<br/>
-            01200 guppy
+            02122 puppy
 <br/>
           </blockquote>
         </details>
@@ -51,26 +49,22 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>00001 abaft</summary>
+      <summary>00001 thump</summary>
       <blockquote>
-        00000 humph
+        01111 humph
 <br/>
-        00001 thump
-<br/>
-        01001 thumb
+        22220 thumb
 <br/>
       </blockquote>
     </details>
     00010 mucky
 <br/>
     <details>
-      <summary>00011 abmho</summary>
+      <summary>00011 chuck</summary>
       <blockquote>
-        00010 chuck
+        11100 duchy
 <br/>
-        00020 duchy
-<br/>
-        00110 chump
+        22200 chump
 <br/>
       </blockquote>
     </details>
@@ -84,13 +78,11 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>00100 abaft</summary>
+      <summary>00100 bunny</summary>
       <blockquote>
-        00001 nutty
+        02102 nutty
 <br/>
-        00010 funny
-<br/>
-        01000 bunny
+        02222 funny
 <br/>
       </blockquote>
     </details>
@@ -118,39 +110,33 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>01000 acted</summary>
+      <summary>01000 twixt</summary>
       <blockquote>
-        00002 vivid
+        00100 vivid
 <br/>
-        00100 twixt
+        00102 digit
 <br/>
-        00101 digit
-<br/>
-        00102 timid
+        20100 timid
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>01001 abaft</summary>
+      <summary>01001 thigh</summary>
       <blockquote>
-        00000 humid
+        01100 humid
 <br/>
-        00001 thigh
-<br/>
-        00010 whiff
+        02200 whiff
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>01010 abamp</summary>
+      <summary>01010 pubic</summary>
       <blockquote>
-        00000 civic
+        00011 civic
 <br/>
-        00010 mimic
+        00012 mimic
 <br/>
-        01000 cubic
-<br/>
-        01001 pubic
+        02221 cubic
 <br/>
       </blockquote>
     </details>
@@ -199,13 +185,11 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>01101 agast</summary>
+      <summary>01101 thing</summary>
       <blockquote>
-        00000 whiny
+        02220 whiny
 <br/>
-        00001 think
-<br/>
-        01001 thing
+        22220 think
 <br/>
       </blockquote>
     </details>
@@ -234,13 +218,11 @@ soare
       <summary>02000 dawts</summary>
       <blockquote>
         <details>
-          <summary>00000 aflaj</summary>
+          <summary>00000 fizzy</summary>
           <blockquote>
-            00000 piggy
+            02002 piggy
 <br/>
-            01000 fizzy
-<br/>
-            01001 jiffy
+            12002 jiffy
 <br/>
           </blockquote>
         </details>
@@ -271,23 +253,21 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>02001 compt</summary>
+      <summary>02001 might</summary>
       <blockquote>
-        00001 tight
+        02010 hippy
+<br/>
+        02021 pithy
+<br/>
+        02221 tight
 <br/>
         <details>
-          <summary>00002 wight</summary>
+          <summary>02222 wight</summary>
           <blockquote>
             02222 fight
 <br/>
           </blockquote>
         </details>
-        00010 hippy
-<br/>
-        00011 pithy
-<br/>
-        00102 might
-<br/>
       </blockquote>
     </details>
     <details>
@@ -396,15 +376,13 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>10100 befog</summary>
+      <summary>10100 flunk</summary>
       <blockquote>
-        00000 plunk
+        02220 blunt
 <br/>
-        00100 flunk
+        02222 plunk
 <br/>
-        00102 flung
-<br/>
-        20000 blunt
+        22220 flung
 <br/>
       </blockquote>
     </details>
@@ -445,28 +423,24 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>11010 bifid</summary>
+      <summary>11010 climb</summary>
       <blockquote>
-        01000 click
+        11100 icily
 <br/>
-        01010 icily
+        12200 click
 <br/>
-        01100 cliff
+        21100 civil
 <br/>
-        02020 civil
-<br/>
-        11000 climb
+        22200 cliff
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>11011 acids</summary>
+      <summary>11011 chili</summary>
       <blockquote>
-        01100 chili
+        22210 chill
 <br/>
-        01200 chill
-<br/>
-        01210 child
+        22220 child
 <br/>
       </blockquote>
     </details>
@@ -540,13 +514,11 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>21000 abamp</summary>
+      <summary>21000 livid</summary>
       <blockquote>
-        00000 livid
+        22020 limit
 <br/>
-        00001 lipid
-<br/>
-        00010 limit
+        22022 lipid
 <br/>
       </blockquote>
     </details>
@@ -562,17 +534,15 @@ soare
   <summary>00001 denet</summary>
   <blockquote>
     <details>
-      <summary>00020 abamp</summary>
+      <summary>00020 impel</summary>
       <blockquote>
-        00000 chief
+        10020 chief
 <br/>
-        00001 pixel
+        10021 libel
 <br/>
-        00011 impel
+        10120 bicep
 <br/>
-        01000 libel
-<br/>
-        01002 bicep
+        10122 pixel
 <br/>
       </blockquote>
     </details>
@@ -644,47 +614,41 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>01001 aceta</summary>
+      <summary>01001 teeth</summary>
       <blockquote>
-        00110 teeth
-<br/>
-        00120 empty
-<br/>
-        00210 theft
-<br/>
         00220 piety
 <br/>
-        01110 ethic
+        01020 empty
+<br/>
+        10201 theft
+<br/>
+        11001 ethic
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>01002 abaci</summary>
+      <summary>01002 cleft</summary>
       <blockquote>
-        00000 exult
+        00102 eight
 <br/>
-        00001 eight
+        01102 exult
 <br/>
-        00010 cleft
-<br/>
-        00021 evict
+        10102 evict
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>01010 acidy</summary>
+      <summary>01010 piece</summary>
       <blockquote>
-        00000 queue
+        00100 elegy
 <br/>
-        00002 elegy
+        00111 emcee
 <br/>
-        00100 liege
+        00202 queue
 <br/>
-        00200 exile
+        01102 exile
 <br/>
-        01000 emcee
-<br/>
-        01100 piece
+        02202 liege
 <br/>
       </blockquote>
     </details>
@@ -703,19 +667,17 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>01020 apeek</summary>
+      <summary>01020 bleep</summary>
       <blockquote>
-        00110 melee
+        00220 cheek
 <br/>
-        00120 excel
+        01110 melee
 <br/>
-        00220 wheel
+        01120 excel
 <br/>
-        00222 cheek
+        01121 expel
 <br/>
-        01120 expel
-<br/>
-        01220 bleep
+        01220 wheel
 <br/>
       </blockquote>
     </details>
@@ -818,15 +780,13 @@ soare
     02002 befit
 <br/>
     <details>
-      <summary>02020 bavin</summary>
+      <summary>02020 bezel</summary>
       <blockquote>
-        00000 jewel
+        02021 level
 <br/>
-        00200 level
+        02022 jewel
 <br/>
-        20000 bezel
-<br/>
-        20200 bevel
+        22022 bevel
 <br/>
       </blockquote>
     </details>
@@ -835,21 +795,19 @@ soare
     02022 beget
 <br/>
     <details>
-      <summary>02100 blain</summary>
+      <summary>02100 neigh</summary>
       <blockquote>
-        00001 penny
+        12000 penny
 <br/>
-        00011 neigh
+        12010 begun
 <br/>
-        00012 feign
+        12110 begin
 <br/>
-        01001 newly
+        12210 being
 <br/>
-        20002 begun
+        12220 feign
 <br/>
-        20011 being
-<br/>
-        20022 begin
+        22000 newly
 <br/>
       </blockquote>
     </details>
@@ -872,15 +830,13 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>10120 aswim</summary>
+      <summary>10120 widen</summary>
       <blockquote>
-        00000 unfed
+        00121 unfed
 <br/>
-        00010 index
+        01221 index
 <br/>
-        00110 widen
-<br/>
-        00200 unwed
+        10121 unwed
 <br/>
       </blockquote>
     </details>
@@ -926,13 +882,11 @@ soare
     11021 tweed
 <br/>
     <details>
-      <summary>11100 aalii</summary>
+      <summary>11100 blend</summary>
       <blockquote>
-        00000 needy
+        00111 needy
 <br/>
-        00010 fiend
-<br/>
-        00100 blend
+        00222 fiend
 <br/>
       </blockquote>
     </details>
@@ -941,13 +895,11 @@ soare
     12000 medic
 <br/>
     <details>
-      <summary>12001 acted</summary>
+      <summary>12001 tepid</summary>
       <blockquote>
-        00111 teddy
+        12022 fetid
 <br/>
-        00112 tepid
-<br/>
-        00212 fetid
+        22001 teddy
 <br/>
       </blockquote>
     </details>
@@ -956,13 +908,11 @@ soare
     20022 duvet
 <br/>
     <details>
-      <summary>21000 aalii</summary>
+      <summary>21000 deuce</summary>
       <blockquote>
-        00000 deuce
+        21000 dwell
 <br/>
-        00100 dwell
-<br/>
-        00200 delve
+        22002 delve
 <br/>
       </blockquote>
     </details>
@@ -1003,15 +953,13 @@ soare
     00020 cycle
 <br/>
     <details>
-      <summary>00100 amice</summary>
+      <summary>00100 mince</summary>
       <blockquote>
-        00102 pixie
+        01002 pixie
 <br/>
-        00112 niche
+        02112 niche
 <br/>
-        00122 wince
-<br/>
-        01122 mince
+        02222 wince
 <br/>
       </blockquote>
     </details>
@@ -1029,26 +977,22 @@ soare
     00121 title
 <br/>
     <details>
-      <summary>00200 aband</summary>
+      <summary>00200 chime</summary>
       <blockquote>
-        00000 chime
+        00202 knife
 <br/>
-        00001 chide
+        02202 whine
 <br/>
-        00010 knife
-<br/>
-        00020 whine
+        22202 chide
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>00201 aceta</summary>
+      <summary>00201 twine</summary>
       <blockquote>
-        00110 twine
+        11202 white
 <br/>
-        00120 white
-<br/>
-        01110 twice
+        22202 twice
 <br/>
       </blockquote>
     </details>
@@ -1059,13 +1003,11 @@ soare
     01001 chute
 <br/>
     <details>
-      <summary>01010 abamp</summary>
+      <summary>01010 fluke</summary>
       <blockquote>
-        00000 fluke
+        02202 plume
 <br/>
-        00020 flume
-<br/>
-        00021 plume
+        22202 flume
 <br/>
       </blockquote>
     </details>
@@ -1099,13 +1041,11 @@ soare
     02201 quite
 <br/>
     <details>
-      <summary>10100 aahed</summary>
+      <summary>10100 binge</summary>
       <blockquote>
-        00010 binge
+        02022 midge
 <br/>
-        00011 midge
-<br/>
-        00110 hinge
+        02222 hinge
 <br/>
       </blockquote>
     </details>
@@ -1160,36 +1100,32 @@ soare
     00100 birch
 <br/>
     <details>
-      <summary>00101 abamp</summary>
+      <summary>00101 mirth</summary>
       <blockquote>
-        00000 dirty
+        02220 dirty
 <br/>
-        00010 mirth
-<br/>
-        01000 birth
+        02222 birth
 <br/>
       </blockquote>
     </details>
     00110 lyric
 <br/>
     <details>
-      <summary>00200 baccy</summary>
+      <summary>00200 brick</summary>
       <blockquote>
-        00000 drink
+        02200 privy
 <br/>
-        00002 privy
+        02202 drink
 <br/>
-        00020 prick
+        02210 crimp
 <br/>
-        00100 crimp
+        02212 crick
 <br/>
-        00120 crick
+        02222 prick
 <br/>
-        20000 brink
+        22200 briny
 <br/>
-        20002 briny
-<br/>
-        20020 brick
+        22202 brink
 <br/>
       </blockquote>
     </details>
@@ -1219,28 +1155,24 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>01000 abaca</summary>
+      <summary>01000 crumb</summary>
       <blockquote>
-        00000 drunk
+        02200 drunk
 <br/>
-        00010 crump
-<br/>
-        01010 crumb
+        22220 crump
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>01001 amuck</summary>
+      <summary>01001 truck</summary>
       <blockquote>
-        00200 truth
+        12200 truth
 <br/>
-        00202 trunk
+        21100 thrum
 <br/>
-        00222 truck
+        22200 trump
 <br/>
-        01100 thrum
-<br/>
-        01200 trump
+        22202 trunk
 <br/>
       </blockquote>
     </details>
@@ -1258,22 +1190,20 @@ soare
     01102 fruit
 <br/>
     <details>
-      <summary>02000 acred</summary>
+      <summary>02000 curry</summary>
       <blockquote>
+        02102 ruddy
+<br/>
+        02202 murky
+<br/>
         <details>
-          <summary>00100 furry</summary>
+          <summary>02222 furry</summary>
           <blockquote>
             02222 hurry
 <br/>
           </blockquote>
         </details>
-        00101 ruddy
-<br/>
-        00200 murky
-<br/>
-        01100 curry
-<br/>
-        01200 curvy
+        22202 curvy
 <br/>
       </blockquote>
     </details>
@@ -1378,15 +1308,13 @@ soare
         01100 plier
 <br/>
         <details>
-          <summary>02000 amped</summary>
+          <summary>02000 viper</summary>
           <blockquote>
-            00020 giver
+            02022 miner
 <br/>
-            00120 piper
+            02122 piper
 <br/>
-            00220 viper
-<br/>
-            01020 miner
+            12022 giver
 <br/>
           </blockquote>
         </details>
@@ -1421,86 +1349,74 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>00121 aarti</summary>
+      <summary>00121 truer</summary>
       <blockquote>
-        00110 truer
+        11020 rivet
 <br/>
-        00111 rivet
-<br/>
-        00210 threw
+        21020 threw
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>00122 abrim</summary>
+      <summary>00122 timer</summary>
       <blockquote>
-        00100 utter
+        10022 utter
 <br/>
-        00110 tiger
+        20022 tuber
 <br/>
-        00111 timer
-<br/>
-        01100 tuber
+        22022 tiger
 <br/>
       </blockquote>
     </details>
     00222 inter
 <br/>
     <details>
-      <summary>01001 civvy</summary>
+      <summary>01001 verve</summary>
       <blockquote>
-        00000 merge
+        01100 wreck
 <br/>
-        00020 nerve
+        02202 merge
 <br/>
-        00100 verge
+        02222 nerve
 <br/>
-        00120 verve
+        12102 revue
 <br/>
-        00200 revue
-<br/>
-        10000 wreck
+        22202 verge
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>01011 abamp</summary>
+      <summary>01011 crepe</summary>
       <blockquote>
-        00000 eerie
+        01101 eerie
 <br/>
-        00001 crepe
-<br/>
-        00020 creme
+        22202 creme
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>01021 arpen</summary>
+      <summary>01021 preen</summary>
       <blockquote>
-        01010 freer
+        01220 freer
 <br/>
-        01110 puree
+        02220 creek
 <br/>
-        01210 rupee
+        02222 green
 <br/>
-        02010 creek
+        11120 rupee
 <br/>
-        02012 green
+        12220 creep
 <br/>
-        02110 creep
-<br/>
-        02112 preen
+        21120 puree
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>01022 abaca</summary>
+      <summary>01022 cheer</summary>
       <blockquote>
-        00000 queer
+        00122 ember
 <br/>
-        00010 cheer
-<br/>
-        01000 ember
+        00222 queer
 <br/>
       </blockquote>
     </details>
@@ -1516,13 +1432,11 @@ soare
     01111 erect
 <br/>
     <details>
-      <summary>01121 aargh</summary>
+      <summary>01121 three</summary>
       <blockquote>
-        00110 greet
+        10110 greet
 <br/>
-        00201 three
-<br/>
-        00210 egret
+        10210 egret
 <br/>
       </blockquote>
     </details>
@@ -1574,21 +1488,19 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>02021 ablow</summary>
+      <summary>02021 repel</summary>
       <blockquote>
-        00000 refer
+        12020 refer
 <br/>
-        00002 renew
+        22020 renew
 <br/>
         <details>
-          <summary>00100 revel</summary>
+          <summary>22022 rebel</summary>
           <blockquote>
-            22022 repel
+            22022 revel
 <br/>
           </blockquote>
         </details>
-        01100 rebel
-<br/>
       </blockquote>
     </details>
     <details>
@@ -1657,17 +1569,15 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>10022 adunc</summary>
+      <summary>10022 cider</summary>
       <blockquote>
-        01000 wider
+        00122 udder
 <br/>
-        01001 cider
+        00222 under
 <br/>
-        01100 udder
+        01122 idler
 <br/>
-        01110 under
-<br/>
-        02000 idler
+        02222 wider
 <br/>
       </blockquote>
     </details>
@@ -1799,25 +1709,23 @@ soare
   </blockquote>
 </details>
 <details>
-  <summary>00020 bluet</summary>
+  <summary>00020 blurt</summary>
   <blockquote>
-    00000 chirp
+    00020 chirp
 <br/>
-    00001 third
+    00021 third
 <br/>
-    00100 quirk
+    00120 quirk
 <br/>
-    00200 churn
+    00220 churn
 <br/>
-    01000 whirl
+    01020 whirl
 <br/>
-    01001 twirl
+    01021 twirl
 <br/>
-    02002 flirt
+    02022 flirt
 <br/>
-    12200 blurb
-<br/>
-    22202 blurt
+    12220 blurb
 <br/>
   </blockquote>
 </details>
@@ -1910,24 +1818,22 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>00001 baffy</summary>
+      <summary>00001 fatty</summary>
       <blockquote>
-        02000 datum
+        02102 tabby
+<br/>
+        02122 tatty
+<br/>
+        02200 datum
 <br/>
         <details>
-          <summary>02002 patty</summary>
+          <summary>02222 batty</summary>
           <blockquote>
-            02122 tatty
+            02222 patty
 <br/>
           </blockquote>
         </details>
-        02102 fatty
-<br/>
-        02222 taffy
-<br/>
-        12002 tabby
-<br/>
-        22002 batty
+        12102 taffy
 <br/>
       </blockquote>
     </details>
@@ -1960,13 +1866,11 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>00011 aahed</summary>
+      <summary>00011 junta</summary>
       <blockquote>
-        02000 tangy
+        00211 tangy
 <br/>
-        10000 junta
-<br/>
-        20000 aunty
+        02221 aunty
 <br/>
       </blockquote>
     </details>
@@ -1998,19 +1902,17 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>00100 aahed</summary>
+      <summary>00100 affix</summary>
       <blockquote>
-        02000 maxim
+        10010 pizza
 <br/>
-        02002 vapid
+        10020 vapid
 <br/>
-        10000 pizza
+        10021 maxim
 <br/>
-        12000 mafia
+        10220 mafia
 <br/>
-        20000 affix
-<br/>
-        20202 aphid
+        20020 aphid
 <br/>
       </blockquote>
     </details>
@@ -2030,15 +1932,13 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>00110 aalii</summary>
+      <summary>00110 admin</summary>
       <blockquote>
-        10010 ninja
+        10011 ninja
 <br/>
-        10020 again
+        10022 again
 <br/>
-        12020 mania
-<br/>
-        20020 admin
+        10121 mania
 <br/>
       </blockquote>
     </details>
@@ -2106,28 +2006,24 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>01001 aalii</summary>
+      <summary>01001 tally</summary>
       <blockquote>
-        02100 tally
+        11022 aptly
 <br/>
-        02200 waltz
+        11100 fatal
 <br/>
-        10100 tubal
+        12200 waltz
 <br/>
-        12100 fatal
-<br/>
-        20100 aptly
+        21100 tubal
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>01002 abaft</summary>
+      <summary>01002 vault</summary>
       <blockquote>
-        10002 vault
+        01222 adult
 <br/>
-        10012 fault
-<br/>
-        20002 adult
+        02222 fault
 <br/>
       </blockquote>
     </details>
@@ -2149,13 +2045,11 @@ soare
     01011 natal
 <br/>
     <details>
-      <summary>01100 aalii</summary>
+      <summary>01100 avail</summary>
       <blockquote>
-        02220 valid
+        11011 villa
 <br/>
-        10110 villa
-<br/>
-        10120 avail
+        11021 valid
 <br/>
       </blockquote>
     </details>
@@ -2167,35 +2061,29 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>01110 aalii</summary>
+      <summary>01110 anvil</summary>
       <blockquote>
-        10110 final
+        11012 final
 <br/>
-        10210 inlay
-<br/>
-        20120 anvil
+        12011 inlay
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>01200 aahed</summary>
+      <summary>01200 daily</summary>
       <blockquote>
-        02000 gaily
+        01210 axial
 <br/>
-        02001 daily
-<br/>
-        10000 axial
+        02222 gaily
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>02000 aahed</summary>
+      <summary>02000 plaza</summary>
       <blockquote>
-        10100 alpha
+        02100 album
 <br/>
-        11000 plaza
-<br/>
-        20000 album
+        12102 alpha
 <br/>
       </blockquote>
     </details>
@@ -2204,13 +2092,11 @@ soare
     02210 align
 <br/>
     <details>
-      <summary>10000 aahed</summary>
+      <summary>10000 macaw</summary>
       <blockquote>
-        02000 wacky
+        01110 aback
 <br/>
-        10000 aback
-<br/>
-        12000 macaw
+        02201 wacky
 <br/>
       </blockquote>
     </details>
@@ -2243,13 +2129,11 @@ soare
     10100 magic
 <br/>
     <details>
-      <summary>10101 aalii</summary>
+      <summary>10101 attic</summary>
       <blockquote>
-        02002 cacti
+        11011 cacti
 <br/>
-        02020 tacit
-<br/>
-        20020 attic
+        11121 tacit
 <br/>
       </blockquote>
     </details>
@@ -2307,13 +2191,11 @@ soare
   <summary>00101 natal</summary>
   <blockquote>
     <details>
-      <summary>00020 aahed</summary>
+      <summary>00020 cheap</summary>
       <blockquote>
-        10010 kebab
+        00120 kebab
 <br/>
-        10011 decay
-<br/>
-        10110 cheap
+        10120 decay
 <br/>
       </blockquote>
     </details>
@@ -2333,32 +2215,28 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>00022 bedim</summary>
+      <summary>00022 pedal</summary>
       <blockquote>
-        01000 equal
+        01022 equal
 <br/>
-        01110 ideal
+        01122 ideal
 <br/>
-        02000 fecal
+        02022 fecal
 <br/>
-        02100 decal
+        02122 decal
 <br/>
-        02200 pedal
-<br/>
-        02201 medal
+        02222 medal
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>00120 aleck</summary>
+      <summary>00120 wheat</summary>
       <blockquote>
-        10100 begat
+        00122 begat
 <br/>
-        10200 wheat
+        02222 cheat
 <br/>
-        10202 tweak
-<br/>
-        10210 cheat
+        10221 tweak
 <br/>
       </blockquote>
     </details>
@@ -2387,24 +2265,20 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>01000 aahed</summary>
+      <summary>01000 mecca</summary>
       <blockquote>
-        10010 mecca
+        01001 abbey
 <br/>
-        10011 media
-<br/>
-        20020 abbey
+        22002 media
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>01001 aahed</summary>
+      <summary>01001 abled</summary>
       <blockquote>
-        10010 fella
+        10110 fella
 <br/>
-        20020 alley
-<br/>
-        20022 abled
+        20120 alley
 <br/>
       </blockquote>
     </details>
@@ -2427,13 +2301,11 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>02001 abamp</summary>
+      <summary>02001 label</summary>
       <blockquote>
-        10000 eagle
+        12010 eagle
 <br/>
-        10001 lapel
-<br/>
-        11000 label
+        22022 lapel
 <br/>
       </blockquote>
     </details>
@@ -2462,15 +2334,13 @@ soare
     02200 matey
 <br/>
     <details>
-      <summary>10020 acerb</summary>
+      <summary>10020 vegan</summary>
       <blockquote>
-        10100 vegan
+        01021 knead
 <br/>
-        10101 began
+        02022 pecan
 <br/>
-        10200 knead
-<br/>
-        11100 pecan
+        02222 began
 <br/>
       </blockquote>
     </details>
@@ -2484,15 +2354,13 @@ soare
     10022 penal
 <br/>
     <details>
-      <summary>11000 aahed</summary>
+      <summary>11000 hyena</summary>
       <blockquote>
-        10010 enema
+        00111 annex
 <br/>
-        10110 hyena
+        00112 enema
 <br/>
-        20012 amend
-<br/>
-        20020 annex
+        00221 amend
 <br/>
       </blockquote>
     </details>
@@ -2527,15 +2395,13 @@ soare
   <summary>00102 gault</summary>
   <blockquote>
     <details>
-      <summary>01000 abaka</summary>
+      <summary>01000 anime</summary>
       <blockquote>
-        20000 anime
+        10002 awake
 <br/>
-        20200 amaze
+        10012 amaze
 <br/>
-        20220 awake
-<br/>
-        22000 abide
+        20202 abide
 <br/>
       </blockquote>
     </details>
@@ -2549,15 +2415,13 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>01020 abamp</summary>
+      <summary>01020 ample</summary>
       <blockquote>
-        20000 ankle
+        20022 ankle
 <br/>
-        20001 apple
+        20122 apple
 <br/>
-        20011 ample
-<br/>
-        21010 amble
+        22022 amble
 <br/>
       </blockquote>
     </details>
@@ -2603,13 +2467,11 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>02020 abaca</summary>
+      <summary>02020 cable</summary>
       <blockquote>
-        10000 maple
+        02022 maple
 <br/>
-        11000 fable
-<br/>
-        11010 cable
+        02222 fable
 <br/>
       </blockquote>
     </details>
@@ -2660,13 +2522,11 @@ soare
   <summary>00110 radar</summary>
   <blockquote>
     <details>
-      <summary>00022 abcee</summary>
+      <summary>00022 vicar</summary>
       <blockquote>
-        10000 lunar
+        00022 lunar
 <br/>
-        10100 cigar
-<br/>
-        10200 vicar
+        02122 cigar
 <br/>
       </blockquote>
     </details>
@@ -2679,17 +2539,15 @@ soare
     02202 nadir
 <br/>
     <details>
-      <summary>10020 abrim</summary>
+      <summary>10020 rural</summary>
       <blockquote>
-        10100 rural
+        00222 viral
 <br/>
-        10110 trial
+        02222 mural
 <br/>
-        10201 mural
+        10022 trial
 <br/>
-        10210 viral
-<br/>
-        11100 urban
+        11020 urban
 <br/>
       </blockquote>
     </details>
@@ -2703,15 +2561,13 @@ soare
     10120 triad
 <br/>
     <details>
-      <summary>11000 abaka</summary>
+      <summary>11000 parka</summary>
       <blockquote>
-        00002 circa
+        00202 circa
 <br/>
-        10002 larva
+        02202 larva
 <br/>
-        10012 karma
-<br/>
-        10022 parka
+        02212 karma
 <br/>
       </blockquote>
     </details>
@@ -2722,15 +2578,13 @@ soare
     11110 drama
 <br/>
     <details>
-      <summary>12000 aheap</summary>
+      <summary>12000 harpy</summary>
       <blockquote>
-        10000 warty
+        02202 warty
 <br/>
-        10001 party
+        02212 party
 <br/>
-        11000 march
-<br/>
-        11001 harpy
+        12200 march
 <br/>
       </blockquote>
     </details>
@@ -2780,13 +2634,11 @@ soare
     22020 rajah
 <br/>
     <details>
-      <summary>22100 abaci</summary>
+      <summary>22100 rapid</summary>
       <blockquote>
-        10000 randy
+        22001 randy
 <br/>
-        10001 rapid
-<br/>
-        11001 rabid
+        22022 rabid
 <br/>
       </blockquote>
     </details>
@@ -2843,13 +2695,11 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>00121 aargh</summary>
+      <summary>00121 renal</summary>
       <blockquote>
-        10100 renal
+        12022 feral
 <br/>
-        10110 regal
-<br/>
-        10200 feral
+        22022 regal
 <br/>
       </blockquote>
     </details>
@@ -3047,26 +2897,22 @@ soare
   </blockquote>
 </details>
 <details>
-  <summary>00121 abele</summary>
+  <summary>00121 alert</summary>
   <blockquote>
-    10100 extra
+    10120 zebra
 <br/>
-    11100 zebra
+    10121 extra
 <br/>
-    20200 avert
-<br/>
-    20210 alert
+    20222 avert
 <br/>
   </blockquote>
 </details>
 <details>
-  <summary>00122 aalii</summary>
+  <summary>00122 afire</summary>
   <blockquote>
-    10000 aware
+    10022 aware
 <br/>
-    20000 azure
-<br/>
-    20010 afire
+    20022 azure
 <br/>
   </blockquote>
 </details>
@@ -3106,13 +2952,11 @@ soare
     01100 quail
 <br/>
     <details>
-      <summary>02000 abaft</summary>
+      <summary>02000 gland</summary>
       <blockquote>
-        00200 gland
+        02220 plant
 <br/>
-        00202 plant
-<br/>
-        01200 bland
+        02222 bland
 <br/>
       </blockquote>
     </details>
@@ -3264,15 +3108,13 @@ soare
     01000 whale
 <br/>
     <details>
-      <summary>02000 aband</summary>
+      <summary>02000 glaze</summary>
       <blockquote>
-        00200 glaze
+        02202 blade
 <br/>
-        00201 glade
+        02222 blaze
 <br/>
-        01200 blaze
-<br/>
-        01201 blade
+        22202 glade
 <br/>
       </blockquote>
     </details>
@@ -3301,13 +3143,11 @@ soare
   <summary>00210 clint</summary>
   <blockquote>
     <details>
-      <summary>00000 aahed</summary>
+      <summary>00000 graph</summary>
       <blockquote>
-        10000 gravy
+        02200 fraud
 <br/>
-        10002 fraud
-<br/>
-        10100 graph
+        22200 gravy
 <br/>
       </blockquote>
     </details>
@@ -3629,39 +3469,33 @@ soare
     00021 thong
 <br/>
     <details>
-      <summary>00100 adaws</summary>
+      <summary>00100 idiom</summary>
       <blockquote>
-        00000 hippo
+        10010 hippo
 <br/>
-        01000 ovoid
+        11010 ovoid
 <br/>
-        01010 widow
-<br/>
-        02000 idiom
+        11020 widow
 <br/>
       </blockquote>
     </details>
     00101 ditto
 <br/>
     <details>
-      <summary>00102 abamp</summary>
+      <summary>00102 bigot</summary>
       <blockquote>
-        00000 idiot
+        01022 idiot
 <br/>
-        00001 pivot
-<br/>
-        01000 bigot
+        02022 pivot
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>00110 abbas</summary>
+      <summary>00110 inbox</summary>
       <blockquote>
-        00000 dingo
+        11010 dingo
 <br/>
-        00200 inbox
-<br/>
-        01000 bingo
+        11110 bingo
 <br/>
       </blockquote>
     </details>
@@ -3681,15 +3515,13 @@ soare
     00220 owing
 <br/>
     <details>
-      <summary>01000 acold</summary>
+      <summary>01000 wooly</summary>
       <blockquote>
-        00110 loopy
-<br/>
-        00120 wooly
-<br/>
-        00121 oddly
-<br/>
         00210 ghoul
+<br/>
+        01022 oddly
+<br/>
+        02212 loopy
 <br/>
       </blockquote>
     </details>
@@ -3701,13 +3533,11 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>01100 aalii</summary>
+      <summary>01100 folio</summary>
       <blockquote>
-        00110 limbo
+        00112 limbo
 <br/>
-        00210 igloo
-<br/>
-        00220 folio
+        01212 igloo
 <br/>
       </blockquote>
     </details>
@@ -3716,15 +3546,13 @@ soare
     01110 lingo
 <br/>
     <details>
-      <summary>02000 abamp</summary>
+      <summary>02000 blood</summary>
       <blockquote>
-        00000 flood
+        02220 gloom
 <br/>
-        00010 gloom
+        02222 flood
 <br/>
-        01000 blood
-<br/>
-        01010 bloom
+        22220 bloom
 <br/>
       </blockquote>
     </details>
@@ -3751,13 +3579,11 @@ soare
     10101 optic
 <br/>
     <details>
-      <summary>12000 abaca</summary>
+      <summary>12000 block</summary>
       <blockquote>
-        00010 clock
+        02212 clock
 <br/>
-        00020 flock
-<br/>
-        01020 block
+        02222 flock
 <br/>
       </blockquote>
     </details>
@@ -3779,15 +3605,13 @@ soare
   <summary>01001 pylon</summary>
   <blockquote>
     <details>
-      <summary>00010 abcee</summary>
+      <summary>00010 gecko</summary>
       <blockquote>
-        00012 evoke
+        01002 video
 <br/>
-        00020 video
+        01021 evoke
 <br/>
-        00120 octet
-<br/>
-        00210 gecko
+        01101 octet
 <br/>
       </blockquote>
     </details>
@@ -3915,50 +3739,44 @@ soare
   <summary>01010 cloot</summary>
   <blockquote>
     <details>
-      <summary>00020 aimer</summary>
+      <summary>00020 rumor</summary>
       <blockquote>
+        00022 vigor
+<br/>
+        00122 minor
+<br/>
+        02222 humor
+<br/>
+        10022 prior
+<br/>
         <details>
-          <summary>00001 furor</summary>
+          <summary>12022 furor</summary>
           <blockquote>
             02222 juror
 <br/>
           </blockquote>
         </details>
-        00201 rumor
-<br/>
-        00202 humor
-<br/>
-        01001 prior
-<br/>
-        02001 rigor
-<br/>
-        02002 vigor
-<br/>
-        02102 minor
+        20022 rigor
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>00021 abmho</summary>
+      <summary>00021 throb</summary>
       <blockquote>
-        00001 tutor
+        10120 tutor
 <br/>
-        00011 throw
+        20120 tumor
 <br/>
-        00201 tumor
-<br/>
-        01011 throb
+        22220 throw
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>00100 abamp</summary>
+      <summary>00100 roomy</summary>
       <blockquote>
-        00000 rhino
+        11020 primo
 <br/>
-        00020 roomy
-<br/>
-        00021 primo
+        21000 rhino
 <br/>
       </blockquote>
     </details>
@@ -3969,13 +3787,11 @@ soare
     00110 forgo
 <br/>
     <details>
-      <summary>00120 aahed</summary>
+      <summary>00120 honor</summary>
       <blockquote>
-        00000 moron
+        02121 moron
 <br/>
-        00001 donor
-<br/>
-        00100 honor
+        02222 donor
 <br/>
       </blockquote>
     </details>
@@ -4021,13 +3837,11 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>00201 abaft</summary>
+      <summary>00201 broth</summary>
       <blockquote>
-        00001 trout
+        02210 trout
 <br/>
-        00011 froth
-<br/>
-        01001 broth
+        02222 froth
 <br/>
       </blockquote>
     </details>
@@ -4062,15 +3876,13 @@ soare
     00221 troop
 <br/>
     <details>
-      <summary>01200 algid</summary>
+      <summary>01200 prowl</summary>
       <blockquote>
-        01000 prowl
+        02201 droll
 <br/>
-        01001 droll
+        02202 broil
 <br/>
-        01020 broil
-<br/>
-        01100 growl
+        02222 growl
 <br/>
       </blockquote>
     </details>
@@ -4094,17 +3906,15 @@ soare
     20100 curio
 <br/>
     <details>
-      <summary>20200 adhan</summary>
+      <summary>20200 crown</summary>
       <blockquote>
-        00000 croup
+        21200 choir
 <br/>
-        00001 crony
+        22200 croup
 <br/>
-        00002 crown
+        22201 crony
 <br/>
-        00100 choir
-<br/>
-        01000 crowd
+        22220 crowd
 <br/>
       </blockquote>
     </details>
@@ -4146,13 +3956,11 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>20010 abler</summary>
+      <summary>20010 odder</summary>
       <blockquote>
-        00021 order
+        20221 order
 <br/>
-        00022 odder
-<br/>
-        00122 older
+        20222 older
 <br/>
       </blockquote>
     </details>
@@ -4248,17 +4056,15 @@ soare
   <summary>01100 cloot</summary>
   <blockquote>
     <details>
-      <summary>00020 aboon</summary>
+      <summary>00020 axion</summary>
       <blockquote>
+        10020 bayou
+<br/>
         10022 wagon
-<br/>
-        11020 bayou
-<br/>
-        20020 axiom
 <br/>
         20021 annoy
 <br/>
-        20022 axion
+        22220 axiom
 <br/>
       </blockquote>
     </details>
@@ -4267,15 +4073,13 @@ soare
     00022 abbot
 <br/>
     <details>
-      <summary>00100 abamp</summary>
+      <summary>00100 banjo</summary>
       <blockquote>
-        10010 mango
+        01002 audio
 <br/>
-        11000 banjo
+        02202 mango
 <br/>
-        11010 mambo
-<br/>
-        20000 audio
+        12002 mambo
 <br/>
       </blockquote>
     </details>
@@ -4289,13 +4093,11 @@ soare
     00121 taboo
 <br/>
     <details>
-      <summary>00200 abrim</summary>
+      <summary>00200 agony</summary>
       <blockquote>
-        20000 agony
+        20200 avoid
 <br/>
-        20001 among
-<br/>
-        20020 avoid
+        21220 among
 <br/>
       </blockquote>
     </details>
@@ -4311,13 +4113,11 @@ soare
     00222 afoot
 <br/>
     <details>
-      <summary>01020 ablow</summary>
+      <summary>01020 alloy</summary>
       <blockquote>
-        20120 alloy
+        20220 aglow
 <br/>
-        20122 allow
-<br/>
-        20222 aglow
+        22220 allow
 <br/>
       </blockquote>
     </details>
@@ -4383,15 +4183,13 @@ soare
   </blockquote>
 </details>
 <details>
-  <summary>01101 abcee</summary>
+  <summary>01101 cameo</summary>
   <blockquote>
-    10010 omega
+    01111 omega
 <br/>
-    10020 oaken
+    02021 oaken
 <br/>
-    10110 ocean
-<br/>
-    10120 cameo
+    11011 ocean
 <br/>
   </blockquote>
 </details>
@@ -4429,13 +4227,11 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>01020 adaws</summary>
+      <summary>01020 armor</summary>
       <blockquote>
-        20000 armor
+        21020 arrow
 <br/>
-        20010 arrow
-<br/>
-        21000 ardor
+        22022 ardor
 <br/>
       </blockquote>
     </details>
@@ -4576,15 +4372,13 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>00010 abaca</summary>
+      <summary>00010 botch</summary>
       <blockquote>
-        00000 tough
+        02102 tough
 <br/>
-        00020 touch
+        02122 touch
 <br/>
-        01000 doubt
-<br/>
-        01020 botch
+        12100 doubt
 <br/>
       </blockquote>
     </details>
@@ -4621,13 +4415,11 @@ soare
     00102 downy
 <br/>
     <details>
-      <summary>00110 abaca</summary>
+      <summary>00110 notch</summary>
       <blockquote>
-        00000 mount
+        12100 mount
 <br/>
-        00010 count
-<br/>
-        00020 notch
+        12110 count
 <br/>
       </blockquote>
     </details>
@@ -4660,13 +4452,11 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>01110 ajies</summary>
+      <summary>01110 joint</summary>
       <blockquote>
-        00100 toxin
+        02111 toxin
 <br/>
-        00200 point
-<br/>
-        01200 joint
+        02222 point
 <br/>
       </blockquote>
     </details>
@@ -4680,13 +4470,11 @@ soare
     01210 tonic
 <br/>
     <details>
-      <summary>10000 ached</summary>
+      <summary>10000 would</summary>
       <blockquote>
-        00000 mogul
+        02110 mogul
 <br/>
-        00002 would
-<br/>
-        01002 could
+        02222 could
 <br/>
       </blockquote>
     </details>
@@ -4701,13 +4489,11 @@ soare
       <summary>10002 defog</summary>
       <blockquote>
         <details>
-          <summary>00010 ajwan</summary>
+          <summary>00010 holly</summary>
           <blockquote>
-            00000 holly
+            02122 lowly
 <br/>
-            00200 lowly
-<br/>
-            01000 jolly
+            02222 jolly
 <br/>
           </blockquote>
         </details>
@@ -4765,17 +4551,15 @@ soare
     01002 covet
 <br/>
     <details>
-      <summary>01010 navew</summary>
+      <summary>01010 woven</summary>
       <blockquote>
-        10020 dozen
+        02022 dozen
 <br/>
-        10021 woken
+        02221 novel
 <br/>
-        10220 coven
+        02222 coven
 <br/>
-        10221 woven
-<br/>
-        20220 novel
+        22022 woken
 <br/>
       </blockquote>
     </details>
@@ -5028,13 +4812,11 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>00022 abaft</summary>
+      <summary>00022 vocal</summary>
       <blockquote>
-        10000 vocal
+        02022 total
 <br/>
-        10001 total
-<br/>
-        10010 focal
+        02222 focal
 <br/>
       </blockquote>
     </details>
@@ -5089,15 +4871,13 @@ soare
 02120 cobra
 <br/>
 <details>
-  <summary>02200 acyls</summary>
+  <summary>02200 loamy</summary>
   <blockquote>
-    10010 loath
+    02200 coach
 <br/>
-    10100 foamy
+    02222 foamy
 <br/>
-    10110 loamy
-<br/>
-    11000 coach
+    22200 loath
 <br/>
   </blockquote>
 </details>
@@ -5231,85 +5011,88 @@ soare
   </blockquote>
 </details>
 <details>
-  <summary>10001 uneth</summary>
+  <summary>10001 guest</summary>
   <blockquote>
     <details>
-      <summary>00100 pesky</summary>
+      <summary>00110 pesky</summary>
       <blockquote>
-        01100 geese
-<br/>
-      </blockquote>
-    </details>
-    00102 welsh
-<br/>
-    <details>
-      <summary>00110 abies</summary>
-      <blockquote>
-        00011 testy
-<br/>
-        00121 islet
-<br/>
-        00211 exist
-<br/>
-        01011 beset
+        01100 sense
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>00111 heist</summary>
+      <summary>00111 zesty</summary>
       <blockquote>
-        11021 these
+        02212 testy
 <br/>
       </blockquote>
     </details>
-    00120 zesty
+    <details>
+      <summary>00112 islet</summary>
+      <blockquote>
+        01012 beset
 <br/>
-    00200 bless
+      </blockquote>
+    </details>
+    <details>
+      <summary>00120 dense</summary>
+      <blockquote>
+        02020 welsh
 <br/>
-    00201 chess
+      </blockquote>
+    </details>
+    <details>
+      <summary>00121 tense</summary>
+      <blockquote>
+        21022 these
 <br/>
-    00202 flesh
+      </blockquote>
+    </details>
+    <details>
+      <summary>00122 heist</summary>
+      <blockquote>
+        01222 exist
 <br/>
-    00211 chest
+      </blockquote>
+    </details>
+    <details>
+      <summary>00210 bless</summary>
+      <blockquote>
+        00222 chess
+<br/>
+      </blockquote>
+    </details>
+    00220 flesh
+<br/>
+    00222 chest
+<br/>
+    01110 ensue
+<br/>
+    01111 fetus
 <br/>
     <details>
-      <summary>01100 dense</summary>
+      <summary>01112 upset</summary>
       <blockquote>
-        02212 sense
+        20222 unset
 <br/>
       </blockquote>
     </details>
-    01110 tense
+    02110 bused
 <br/>
-    10100 bused
+    02222 quest
 <br/>
-    10110 fetus
+    20120 geese
 <br/>
-    10200 guess
-<br/>
-    <details>
-      <summary>10210 guest</summary>
-      <blockquote>
-        02222 quest
-<br/>
-      </blockquote>
-    </details>
-    12100 ensue
-<br/>
-    20110 upset
-<br/>
-    22110 unset
+    22210 guess
 <br/>
   </blockquote>
 </details>
 <details>
-  <summary>10002 abies</summary>
+  <summary>10002 pulse</summary>
   <blockquote>
-    00011 pulse
+    01012 issue
 <br/>
-    00111 issue
-<br/>
-    00211 guise
+    02022 guise
 <br/>
   </blockquote>
 </details>
@@ -5533,13 +5316,11 @@ soare
     01101 aisle
 <br/>
     <details>
-      <summary>02000 abamp</summary>
+      <summary>02000 cause</summary>
       <blockquote>
-        10000 cause
+        02012 masse
 <br/>
-        10001 pause
-<br/>
-        10010 masse
+        02222 pause
 <br/>
       </blockquote>
     </details>
@@ -5574,26 +5355,22 @@ soare
   </blockquote>
 </details>
 <details>
-  <summary>10110 aargh</summary>
+  <summary>10110 harsh</summary>
   <blockquote>
-    02100 raspy
+    01120 artsy
 <br/>
-    02201 harsh
+    02110 raspy
 <br/>
-    02202 marsh
-<br/>
-    20100 artsy
+    02222 marsh
 <br/>
   </blockquote>
 </details>
 <details>
-  <summary>10112 aalii</summary>
+  <summary>10112 raise</summary>
   <blockquote>
-    02000 parse
+    11222 arise
 <br/>
-    02010 raise
-<br/>
-    20010 arise
+    12022 parse
 <br/>
   </blockquote>
 </details>
@@ -5667,13 +5444,11 @@ soare
   </blockquote>
 </details>
 <details>
-  <summary>10202 achar</summary>
+  <summary>10202 chase</summary>
   <blockquote>
-    10000 usage
+    00212 usage
 <br/>
-    10100 phase
-<br/>
-    11100 chase
+    02222 phase
 <br/>
   </blockquote>
 </details>
@@ -5730,15 +5505,13 @@ soare
   </blockquote>
 </details>
 <details>
-  <summary>11001 abbes</summary>
+  <summary>11001 pesto</summary>
   <blockquote>
-    00011 pesto
+    01101 obese
 <br/>
-    00012 ethos
+    01111 ethos
 <br/>
-    00021 onset
-<br/>
-    02011 obese
+    01211 onset
 <br/>
   </blockquote>
 </details>
@@ -5793,13 +5566,11 @@ soare
 11012 prose
 <br/>
 <details>
-  <summary>11100 aalii</summary>
+  <summary>11100 lasso</summary>
   <blockquote>
-    02000 mason
+    01101 ascot
 <br/>
-    02100 lasso
-<br/>
-    20000 ascot
+    02201 mason
 <br/>
   </blockquote>
 </details>
@@ -5886,24 +5657,20 @@ soare
   </blockquote>
 </details>
 <details>
-  <summary>12012 aargh</summary>
+  <summary>12012 horse</summary>
   <blockquote>
-    00100 rouse
+    02122 rouse
 <br/>
-    00200 worse
-<br/>
-    00201 horse
+    02222 worse
 <br/>
   </blockquote>
 </details>
 <details>
-  <summary>12200 abaca</summary>
+  <summary>12200 boast</summary>
   <blockquote>
-    00200 toast
+    02221 toast
 <br/>
-    00210 coast
-<br/>
-    01200 boast
+    02222 coast
 <br/>
   </blockquote>
 </details>
@@ -5936,15 +5703,13 @@ soare
     00012 snuck
 <br/>
     <details>
-      <summary>00020 agast</summary>
+      <summary>00020 stunt</summary>
       <blockquote>
-        00011 stunt
+        20220 swung
 <br/>
-        00012 shunt
+        20222 shunt
 <br/>
-        01010 swung
-<br/>
-        01011 stung
+        22220 stung
 <br/>
       </blockquote>
     </details>
@@ -5953,28 +5718,24 @@ soare
     00022 stunk
 <br/>
     <details>
-      <summary>00100 abash</summary>
+      <summary>00100 sixty</summary>
       <blockquote>
-        00010 sixty
+        21000 squib
 <br/>
-        00011 sight
+        22010 sight
 <br/>
-        00012 sixth
-<br/>
-        01010 squib
+        22220 sixth
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>00200 ahent</summary>
+      <summary>00200 shift</summary>
       <blockquote>
-        00001 stiff
+        20211 stiff
 <br/>
-        00002 swift
+        20222 swift
 <br/>
-        01001 smith
-<br/>
-        02002 shift
+        21201 smith
 <br/>
       </blockquote>
     </details>
@@ -6002,24 +5763,20 @@ soare
     00222 stink
 <br/>
     <details>
-      <summary>01000 ahull</summary>
+      <summary>01000 sully</summary>
       <blockquote>
-        00010 slyly
+        20021 shyly
 <br/>
-        00110 sully
-<br/>
-        02020 shyly
+        20121 slyly
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>01001 acyls</summary>
+      <summary>01001 skull</summary>
       <blockquote>
-        00011 skull
+        21110 sulky
 <br/>
-        00021 skulk
-<br/>
-        00111 sulky
+        21220 skulk
 <br/>
       </blockquote>
     </details>
@@ -6028,13 +5785,11 @@ soare
     01101 silky
 <br/>
     <details>
-      <summary>01200 arett</summary>
+      <summary>01200 stilt</summary>
       <blockquote>
-        00000 swill
+        20210 swill
 <br/>
-        00010 still
-<br/>
-        00012 stilt
+        22210 still
 <br/>
       </blockquote>
     </details>
@@ -6108,15 +5863,13 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>00010 adhan</summary>
+      <summary>00010 sheep</summary>
       <blockquote>
-        00000 sweep
+        20201 spend
 <br/>
-        00100 sheep
+        20221 speed
 <br/>
-        01000 speed
-<br/>
-        01001 spend
+        20222 sweep
 <br/>
       </blockquote>
     </details>
@@ -6132,15 +5885,13 @@ soare
     00022 swept
 <br/>
     <details>
-      <summary>00100 agene</summary>
+      <summary>00100 sieve</summary>
       <blockquote>
-        00110 sinew
+        21200 sheik
 <br/>
-        00200 sheik
+        22100 sinew
 <br/>
-        00202 sieve
-<br/>
-        01202 siege
+        22202 siege
 <br/>
       </blockquote>
     </details>
@@ -6200,13 +5951,11 @@ soare
     00100 singe
 <br/>
     <details>
-      <summary>00200 aahed</summary>
+      <summary>00200 shine</summary>
       <blockquote>
-        00010 swine
+        20212 snide
 <br/>
-        00011 snide
-<br/>
-        00110 shine
+        20222 swine
 <br/>
       </blockquote>
     </details>
@@ -6431,13 +6180,11 @@ soare
   </blockquote>
 </details>
 <details>
-  <summary>20102 ablet</summary>
+  <summary>20102 sauce</summary>
   <blockquote>
-    10010 sauce
+    22002 salve
 <br/>
-    10011 saute
-<br/>
-    10210 salve
+    22202 saute
 <br/>
   </blockquote>
 </details>
@@ -6486,24 +6233,20 @@ soare
   <summary>20200 clint</summary>
   <blockquote>
     <details>
-      <summary>00000 aahed</summary>
+      <summary>00000 shaky</summary>
       <blockquote>
-        10000 swamp
+        20200 swamp
 <br/>
-        10100 shaky
-<br/>
-        10101 shady
+        22202 shady
 <br/>
       </blockquote>
     </details>
     <details>
-      <summary>00001 abmho</summary>
+      <summary>00001 stamp</summary>
       <blockquote>
-        10000 staff
+        21200 swath
 <br/>
-        10010 swath
-<br/>
-        10100 stamp
+        22200 staff
 <br/>
       </blockquote>
     </details>
@@ -6537,13 +6280,11 @@ soare
     00111 stain
 <br/>
     <details>
-      <summary>01000 ahull</summary>
+      <summary>01000 small</summary>
       <blockquote>
-        10022 small
+        20202 shawl
 <br/>
-        12002 shawl
-<br/>
-        12022 shall
+        20222 shall
 <br/>
       </blockquote>
     </details>
@@ -6565,13 +6306,11 @@ soare
     02110 slain
 <br/>
     <details>
-      <summary>10000 abamp</summary>
+      <summary>10000 scamp</summary>
       <blockquote>
-        00200 shack
+        21200 shack
 <br/>
-        00210 smack
-<br/>
-        00222 scamp
+        21210 smack
 <br/>
       </blockquote>
     </details>
@@ -6600,13 +6339,11 @@ soare
   <summary>20202 thilk</summary>
   <blockquote>
     <details>
-      <summary>00000 ached</summary>
+      <summary>00000 space</summary>
       <blockquote>
-        10010 suave
+        20202 suave
 <br/>
-        10011 spade
-<br/>
-        11010 space
+        22202 spade
 <br/>
       </blockquote>
     </details>
@@ -6634,13 +6371,11 @@ soare
     02020 shale
 <br/>
     <details>
-      <summary>10000 agave</summary>
+      <summary>10000 stave</summary>
       <blockquote>
-        00202 state
+        21202 state
 <br/>
-        00222 stave
-<br/>
-        01202 stage
+        22202 stage
 <br/>
       </blockquote>
     </details>
@@ -6758,17 +6493,15 @@ soare
       </blockquote>
     </details>
     <details>
-      <summary>00210 ament</summary>
+      <summary>00210 spout</summary>
       <blockquote>
-        00001 stout
+        20201 stony
 <br/>
-        00002 spout
+        20221 stout
 <br/>
-        00012 snout
+        20222 snout
 <br/>
-        00021 stony
-<br/>
-        01001 stomp
+        21201 stomp
 <br/>
       </blockquote>
     </details>
@@ -6801,13 +6534,11 @@ soare
     10201 shock
 <br/>
     <details>
-      <summary>10210 abaci</summary>
+      <summary>10210 stoic</summary>
       <blockquote>
-        00010 scout
+        21201 scout
 <br/>
-        00011 stoic
-<br/>
-        00020 stock
+        22201 stock
 <br/>
       </blockquote>
     </details>
@@ -6914,32 +6645,28 @@ soare
   </blockquote>
 </details>
 <details>
-  <summary>21100 ablow</summary>
+  <summary>21100 salvo</summary>
   <blockquote>
-    10020 savoy
+    21101 shoal
 <br/>
-    10110 shoal
+    22011 savoy
 <br/>
-    10210 salvo
-<br/>
-    10220 salon
+    22201 salon
 <br/>
   </blockquote>
 </details>
 21110 savor
 <br/>
 <details>
-  <summary>22000 acidy</summary>
+  <summary>22000 sound</summary>
   <blockquote>
-    00000 south
+    22000 soggy
 <br/>
-    00002 soggy
+    22002 solid
 <br/>
-    00010 sound
+    22010 sonic
 <br/>
-    00110 solid
-<br/>
-    01100 sonic
+    22200 south
 <br/>
   </blockquote>
 </details>
@@ -6963,4 +6690,3 @@ soare
 </details>
 22200 soapy
 <br/>
-
